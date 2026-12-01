@@ -16,6 +16,15 @@ The spine is the source of truth. Pages import it through [`src/lib/spine.ts`](s
 
 Edit `spine/spine.json` first when the red thread, box, or pillars change. Keep public surfaces inside `constraints.public` (no employer or client names, no invented claims, glossary discipline).
 
+## Kintsugi fixes
+
+Some PRs come from Kintsugi, the owner's phone-to-PR loop (private repo `xyzcharlize/kintsugi`). They use branches `kintsugi/<n>` and say "Fixes xyzcharlize/kintsugi#n".
+
+- The agent fixes only the crack described. Spine-first and `constraints.public` apply as everywhere else.
+- Kintsugi doesn't let the agent change `.github/`, `package.json`, the lockfile, `astro.config.*` or `tsconfig.json`. Changes to `spine/`, `src/lib/` or `BaseLayout.astro` are flagged for the owner.
+- Before/after screenshots are rendered by the pipeline, not by the agent, which keeps "the owner reviews the site".
+- `<meta name="build-sha">` (from `PUBLIC_BUILD_SHA` in `deploy-pages.yml`) tells Kintsugi which build a crack was seen on.
+
 ## Local
 
 ```bash

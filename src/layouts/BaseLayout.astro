@@ -13,6 +13,8 @@ const {
 } = Astro.props;
 
 const base = import.meta.env.BASE_URL;
+// Commit the page was built from; Kintsugi captures it with each crack. Set in deploy-pages.yml.
+const buildSha = import.meta.env.PUBLIC_BUILD_SHA ?? 'dev';
 const canonical = new URL(Astro.url.pathname, Astro.site);
 ---
 
@@ -22,6 +24,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="generator" content={Astro.generator} />
+    <meta name="build-sha" content={buildSha} />
     <meta name="description" content={description} />
     <meta name="color-scheme" content="dark light" />
     <meta property="og:title" content={title} />
