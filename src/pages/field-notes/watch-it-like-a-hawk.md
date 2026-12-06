@@ -8,7 +8,7 @@ tags: [ai-native, software-delivery, verification, process-debt, ooda]
 
 # Field note: Watch it like a hawk — process debt in the age of AI-native development
 
-*December 2026. Notes from a conference talk, a podcast, and a question from a client that I couldn't answer. Claude interviewed me for this note and wrote one passage itself; it is marked.*
+*December 2026. Notes from a conference talk, a podcast, and a question from a client that I couldn't answer.*
 
 A client asked me recently if I knew a company in Switzerland whose AI policy lets it keep adapting at the speed of AI. A policy that doesn't block every new opportunity until the next approval round, but lets the company take it up while it still matters.
 
@@ -134,7 +134,7 @@ Technical debt slows you down. Process debt puts you at risk.
 
 ## Why there's no adaptable policy
 
-Governance can't be a document that holds for five years. It has to provide guardrails and enablement from a different place. I asked Claude, which interviewed me for this note, where it thinks that place is. *Its answer:* Governance moves into the loop. First, into the top of Lauren's pyramid: policies become checks the system runs on every change, such as permission boundaries for agents, dependency and cryptography rules, and required evidence that a change works. A policy you can't run is a hope, not a guardrail. Second, governance watches the loop instead of auditing it once a year: revert rates, verification coverage, what agents merged on their own, which new vulnerabilities touch which systems. Third, it becomes a paved road rather than a gate. The fastest way to get a guardrail followed is to make it the easiest path. The people who govern have to become gardeners too.
+Governance can't be a document that holds for five years. It has to provide guardrails and enablement from a different place. I asked Claude where it thinks that place is. *Its answer:* Governance moves into the loop. First, into the top of Lauren's pyramid: policies become checks the system runs on every change, such as permission boundaries for agents, dependency and cryptography rules, and required evidence that a change works. A policy you can't run is a hope, not a guardrail. Second, governance watches the loop instead of auditing it once a year: revert rates, verification coverage, what agents merged on their own, which new vulnerabilities touch which systems. Third, it becomes a paved road rather than a gate. The fastest way to get a guardrail followed is to make it the easiest path. The people who govern have to become gardeners too.
 
 Spawn already works this way. Its rule about unattended agents isn't in a policy document. It's in the product.
 
