@@ -1990,3 +1990,71 @@ pre {
     font-size: 0.8rem;
   }
 }
+
+/* Hand-drawn sketch figure (field notes) */
+.prose-block .sketch {
+  margin: 1.75rem 0;
+}
+
+.prose-block .sketch svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.prose-block .sketch .sk-axis,
+.prose-block .sketch .sk-thin {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.prose-block .sketch .sk-thin {
+  stroke-width: 1.6;
+}
+
+.prose-block .sketch .sk-fast,
+.prose-block .sketch .sk-slow {
+  fill: none;
+  stroke-width: 3.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.prose-block .sketch .sk-fast { stroke: var(--gold); }
+.prose-block .sketch .sk-slow { stroke: var(--accent-bright); }
+
+.prose-block .sketch .sk-hatch {
+  stroke: var(--accent-bright);
+  stroke-opacity: 0.45;
+  stroke-width: 1.4;
+}
+
+.prose-block .sketch .sk-label {
+  font-family: "Bradley Hand", "Segoe Print", "Comic Sans MS", cursive;
+  font-size: 17px;
+  fill: var(--ink);
+}
+
+.prose-block .sketch .sk-big { font-size: 22px; font-weight: 700; }
+.prose-block .sketch .sk-small { font-size: 15px; fill: var(--ink-soft); }
+.prose-block .sketch .sk-fast-text { fill: var(--gold); }
+.prose-block .sketch .sk-slow-text { fill: var(--accent-bright); }
+.prose-block .sketch .pf-1 { fill: var(--gold); fill-opacity: 0.3; }
+.prose-block .sketch .pf-2 { fill: var(--gold); fill-opacity: 0.16; }
+.prose-block .sketch .pf-3 { fill: var(--wash); fill-opacity: 0.6; }
+.prose-block .sketch .pf-4 { fill: var(--accent); fill-opacity: 0.2; }
+
+.prose-block .sketch figcaption {
+  margin-top: 0.5rem;
+  color: var(--muted);
+  font-size: 0.88rem;
+  text-align: center;
+}
+
+@media (max-width: 520px) {
+  .prose-block .sketch .sk-small { font-size: 18px; }
+  .prose-block .sketch .sk-label:not(.sk-small):not(.sk-big) { font-size: 19px; }
+}
