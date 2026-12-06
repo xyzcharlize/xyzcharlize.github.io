@@ -134,9 +134,7 @@ Technical debt slows you down. Process debt puts you at risk.
 
 ## Why there's no adaptable policy
 
-Governance can't be a document that holds for five years. It has to provide guardrails and enablement from a different place. I asked Claude where it thinks that place is. *Its answer:* Governance moves into the loop. First, into the top of Lauren's pyramid: policies become checks the system runs on every change, such as permission boundaries for agents, dependency and cryptography rules, and required evidence that a change works. A policy you can't run is a hope, not a guardrail. Second, governance watches the loop instead of auditing it once a year: revert rates, verification coverage, what agents merged on their own, which new vulnerabilities touch which systems. Third, it becomes a paved road rather than a gate. The fastest way to get a guardrail followed is to make it the easiest path. The people who govern have to become gardeners too.
-
-Spawn already works this way. Its rule about unattended agents isn't in a policy document. It's in the product.
+Governance can't be a document that holds for five years. It has to provide guardrails and enablement from a different place. I asked Claude where it thinks that place is. *Its answer:* Governance moves into the loop. Instead of auditing once a year, it watches signals all the time: revert rates, verification coverage, what agents merged on their own, which new vulnerabilities touch which systems. And it becomes a paved road rather than a gate. The fastest way to get a guardrail followed is to make it the easiest path. The people who govern have to become gardeners too.
 
 ## Where to start: the slowest link
 

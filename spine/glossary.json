@@ -97,6 +97,14 @@
       ],
       "state": "defined",
       "text": "Written instructions an agent can run inside the factory: curriculum, storyboard, script, slides, video, quality review. Separate from the human skills a team still has to grow."
+    },
+    {
+      "id": "process-debt",
+      "forms": [
+        "process debt"
+      ],
+      "state": "defined",
+      "text": "The growing gap between how a company builds software and how software is now built. Like technical debt it charges interest, but the interest is paid in risk."
     }
   ]
 }
