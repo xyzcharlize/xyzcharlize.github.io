@@ -22,11 +22,11 @@ The first was [Lauren Tan's talk "All Code Is Slop (Except Mine)"](https://ai.en
 
 You can't read 300 pull requests a day. So her job changed, and she describes it with a picture I keep coming back to: *"your codebase is kind of like a garden."* Code is the biggest input agents learn from. Every workaround left lying around is a weed the next agent will copy, so keeping the garden clean is how you improve what agents produce tomorrow.
 
-How does the gardener work? Lauren draws it as an inverse pyramid of *"where to spend time on your agent's environment."* I read the width as how much time each layer deserves: the most for the wide layers at the top, the least for the narrow one at the bottom.
+How does the gardener work? Lauren answers the question *"how do I trust my agents more?"* with an inverse pyramid of *"where to spend time on your agent's environment."* She calls it the poteto pyramid (she introduces herself as Potato). The arrow on her slide is cost: the further down a layer sits, the more it costs. So you put as much as possible into the wide, cheap layers at the top.
 
-<figure class="sketch" aria-label="Sketch of Lauren Tan's inverse pyramid">
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 410" width="100%" role="img" aria-labelledby="pyr-title">
-    <title id="pyr-title">Lauren Tan's inverse pyramid, from widest to narrowest: the code itself (API design, architecture, refactoring); static analysis (lint rules, types, compilers, tests); verification (runtime and formal); prose (rules, skills, AGENTS.md).</title>
+<figure class="sketch" aria-label="Sketch of Lauren Tan's poteto pyramid">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 410" width="100%" role="img" aria-labelledby="pyr-title">
+    <title id="pyr-title">How do I trust my agents more? Lauren Tan's inverse pyramid, from widest to narrowest, with cost rising towards the bottom: codebase (good API design, architecture, refactoring); static analysis (lints, types, compilers, tests, CI); verification (formal, runtime); prose (rules, skills, AGENTS.md); human review.</title>
     <defs>
       <filter id="rough-pyr" x="-5%" y="-5%" width="110%" height="110%">
         <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="5"/>
@@ -34,28 +34,35 @@ How does the gardener work? Lauren draws it as an inverse pyramid of *"where to 
       </filter>
     </defs>
     <g filter="url(#rough-pyr)">
-      <path d="M 30.0 30 L 570.0 30 L 502.5 115 L 97.5 115 Z" class="pf-1" fill="#d39a4a" fill-opacity="0.30" stroke="none"/>
-      <path d="M 97.5 115 L 502.5 115 L 435.0 200 L 165.0 200 Z" class="pf-2" fill="#d39a4a" fill-opacity="0.18" stroke="none"/>
-      <path d="M 165.0 200 L 435.0 200 L 367.5 285 L 232.5 285 Z" class="pf-3" fill="#5b7a9c" fill-opacity="0.35" stroke="none"/>
-      <path d="M 232.5 285 L 367.5 285 L 300 370 Z" class="pf-4" fill="#ff2d78" fill-opacity="0.22" stroke="none"/>
-      <path d="M 97.5 115 L 502.5 115" class="sk-thin" fill="none" stroke="#8a94a3" stroke-width="1.6" stroke-linecap="round"/>
-      <path d="M 165.0 200 L 435.0 200" class="sk-thin" fill="none" stroke="#8a94a3" stroke-width="1.6" stroke-linecap="round"/>
-      <path d="M 232.5 285 L 367.5 285" class="sk-thin" fill="none" stroke="#8a94a3" stroke-width="1.6" stroke-linecap="round"/>
-      <path d="M 30 30 L 570 30 L 300 370 Z" class="sk-axis" fill="none" stroke="#8a94a3" stroke-width="2.2" stroke-linejoin="round"/>
+      <path d="M 70.0 30 L 600.0 30 L 547.0 104 L 123.0 104 Z" class="pf-1" fill="#d39a4a" fill-opacity="0.32" stroke="none"/>
+      <path d="M 123.0 104 L 547.0 104 L 494.0 178 L 176.0 178 Z" class="pf-2" fill="#d39a4a" fill-opacity="0.2" stroke="none"/>
+      <path d="M 176.0 178 L 494.0 178 L 441.0 252 L 229.0 252 Z" class="pf-3" fill="#5b7a9c" fill-opacity="0.35" stroke="none"/>
+      <path d="M 229.0 252 L 441.0 252 L 388.0 326 L 282.0 326 Z" class="pf-4" fill="#ff2d78" fill-opacity="0.18" stroke="none"/>
+      <path d="M 282.0 326 L 388.0 326 L 335 400 Z" class="pf-5" fill="#ff2d78" fill-opacity="0.32" stroke="none"/>
+      <path d="M 123.0 104 L 547.0 104" class="sk-thin" fill="none" stroke="#8a94a3" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M 176.0 178 L 494.0 178" class="sk-thin" fill="none" stroke="#8a94a3" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M 229.0 252 L 441.0 252" class="sk-thin" fill="none" stroke="#8a94a3" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M 282.0 326 L 388.0 326" class="sk-thin" fill="none" stroke="#8a94a3" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M 70 30 L 600 30 L 335 400 Z" class="sk-axis" fill="none" stroke="#8a94a3" stroke-width="2.2" stroke-linejoin="round"/>
+      <path d="M 52 34 L 52 398 M 45 386 L 52 399 L 59 386" class="sk-axis" fill="none" stroke="#8a94a3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 455 290 C 430 292, 410 292, 392 289" class="sk-thin" fill="none" stroke="#8a94a3" stroke-width="1.6" stroke-linecap="round"/>
     </g>
-    <text x="300" y="66" text-anchor="middle" class="sk-label sk-big" fill="#8a94a3" font-size="21" font-weight="700" font-family="Bradley Hand, Segoe Print, Comic Sans MS, cursive">The code itself</text>
-    <text x="300" y="90" text-anchor="middle" class="sk-label sk-small" fill="#8a94a3" font-size="15" font-family="Bradley Hand, Segoe Print, Comic Sans MS, cursive">API design, architecture, refactoring</text>
-    <text x="300" y="150" text-anchor="middle" class="sk-label sk-big" fill="#8a94a3" font-size="21" font-weight="700" font-family="Bradley Hand, Segoe Print, Comic Sans MS, cursive">Static analysis</text>
-    <text x="300" y="174" text-anchor="middle" class="sk-label sk-small" fill="#8a94a3" font-size="15" font-family="Bradley Hand, Segoe Print, Comic Sans MS, cursive">lint, types, compilers, tests</text>
-    <text x="300" y="234" text-anchor="middle" class="sk-label sk-big" fill="#8a94a3" font-size="21" font-weight="700" font-family="Bradley Hand, Segoe Print, Comic Sans MS, cursive">Verification</text>
-    <text x="300" y="258" text-anchor="middle" class="sk-label sk-small" fill="#8a94a3" font-size="15" font-family="Bradley Hand, Segoe Print, Comic Sans MS, cursive">runtime and formal</text>
-    <text x="300" y="318" text-anchor="middle" class="sk-label sk-big" fill="#8a94a3" font-size="21" font-weight="700" font-family="Bradley Hand, Segoe Print, Comic Sans MS, cursive">Prose</text>
-    <text x="300" y="396" text-anchor="middle" class="sk-label sk-small" fill="#8a94a3" font-size="15" font-family="Bradley Hand, Segoe Print, Comic Sans MS, cursive">rules, skills, AGENTS.md</text>
+    <text x="335" y="63" text-anchor="middle" class="sk-label sk-big" fill="#8a94a3" font-size="21" font-weight="700" font-family="Bradley Hand, Segoe Print, Comic Sans MS, cursive">codebase</text>
+    <text x="335" y="86" text-anchor="middle" class="sk-label sk-small" fill="#8a94a3" font-size="15" font-family="Bradley Hand, Segoe Print, Comic Sans MS, cursive">good API design, architecture, refactoring</text>
+    <text x="335" y="137" text-anchor="middle" class="sk-label sk-big" fill="#8a94a3" font-size="21" font-weight="700" font-family="Bradley Hand, Segoe Print, Comic Sans MS, cursive">static analysis</text>
+    <text x="335" y="160" text-anchor="middle" class="sk-label sk-small" fill="#8a94a3" font-size="15" font-family="Bradley Hand, Segoe Print, Comic Sans MS, cursive">lints, types, compilers, tests, CI</text>
+    <text x="335" y="211" text-anchor="middle" class="sk-label sk-big" fill="#8a94a3" font-size="21" font-weight="700" font-family="Bradley Hand, Segoe Print, Comic Sans MS, cursive">verification</text>
+    <text x="335" y="234" text-anchor="middle" class="sk-label sk-small" fill="#8a94a3" font-size="15" font-family="Bradley Hand, Segoe Print, Comic Sans MS, cursive">formal, runtime</text>
+    <text x="335" y="287" text-anchor="middle" class="sk-label sk-big" fill="#8a94a3" font-size="21" font-weight="700" font-family="Bradley Hand, Segoe Print, Comic Sans MS, cursive">prose</text>
+    <text x="462" y="295" text-anchor="start" class="sk-label sk-small" fill="#8a94a3" font-size="15" font-family="Bradley Hand, Segoe Print, Comic Sans MS, cursive">rules, skills, AGENTS.md</text>
+    <text x="335" y="344" text-anchor="middle" class="sk-label sk-mid" fill="#8a94a3" font-size="16" font-weight="700" font-family="Bradley Hand, Segoe Print, Comic Sans MS, cursive">human</text>
+    <text x="335" y="361" text-anchor="middle" class="sk-label sk-mid" fill="#8a94a3" font-size="16" font-weight="700" font-family="Bradley Hand, Segoe Print, Comic Sans MS, cursive">review</text>
+    <text x="42" y="220" text-anchor="end" class="sk-label sk-small" fill="#8a94a3" font-size="15" font-family="Bradley Hand, Segoe Print, Comic Sans MS, cursive">cost</text>
   </svg>
-  <figcaption>My sketch of Lauren Tan's inverse pyramid, after her talk. The top two layers are deterministic.</figcaption>
+  <figcaption>"How do I trust my agents more?" My sketch of Lauren Tan's poteto pyramid, after her slide. The further down, the higher the cost.</figcaption>
 </figure>
 
-The first two layers are deterministic: the code itself shapes what agents can produce. Verification at runtime and formal verification check whether the agent understood what you wanted. Prose, meaning rules, skills and an `AGENTS.md` file, is kept for *"things that require judgment."* Her rule: *"whenever you're correcting your agent, think about how you can make that a deterministic check."*
+The first two layers are deterministic: the codebase itself and static analysis shape what agents can produce, cheaply and on every change. Verification at runtime and formal verification check whether the agent understood what you wanted. Prose, meaning rules, skills and an `AGENTS.md` file, is kept for *"things that require judgment."* Human review sits at the tip: the most expensive layer, and the one that scales worst when 300 pull requests arrive in a day. Her rule: *"whenever you're correcting your agent, think about how you can make that a deterministic check."*
 
 Verification is where the tokens go. Lauren cited a tweet from Cindy, who says that 70% of her daily tokens now go into verification, and added that this *"tracks with what I see as well."* It matches my experience too. Verification is the hardest part of AI-native development, and the most important one.
 

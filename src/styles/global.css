@@ -2045,7 +2045,9 @@ pre {
 .prose-block .sketch .pf-1 { fill: var(--gold); fill-opacity: 0.3; }
 .prose-block .sketch .pf-2 { fill: var(--gold); fill-opacity: 0.16; }
 .prose-block .sketch .pf-3 { fill: var(--wash); fill-opacity: 0.6; }
-.prose-block .sketch .pf-4 { fill: var(--accent); fill-opacity: 0.2; }
+.prose-block .sketch .pf-4 { fill: var(--accent); fill-opacity: 0.16; }
+.prose-block .sketch .pf-5 { fill: var(--accent); fill-opacity: 0.3; }
+.prose-block .sketch .sk-mid { font-size: 16px; font-weight: 700; }
 
 .prose-block .sketch figcaption {
   margin-top: 0.5rem;
