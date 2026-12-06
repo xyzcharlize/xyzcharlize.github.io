@@ -140,7 +140,7 @@ Governance can't be a document that holds for five years. It has to provide guar
 
 None of this needs a transformation programme to begin. Start with the slowest piece in your chain. Ask a colleague over coffee where you lose the most time and the most energy, and what you'd need to drop to speed up. Here are some questions to take along, using the images from this note:
 
-**Ask leadership first**
+**The most urgent one, for leadership**
 - Anthropic and OpenAI are moving their own post-quantum migration to the first half of 2027. Do you know where your systems rely on today's cryptography, and could your process replace it by then?
 
 **Find the slowest link**
