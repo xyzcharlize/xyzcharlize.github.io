@@ -2,7 +2,7 @@
 layout: ../../layouts/FieldNoteLayout.astro
 title: "Field note: Watch it like a hawk — process debt in the age of AI-native development"
 date: 2026-12-06
-description: "A client asked me for an AI policy that can keep up. I didn't have one. Two talks from the frontier showed me why: most companies are building up process debt."
+description: "A client asked me for an AI policy that can keep up. I didn't have one. A talk and a podcast from the frontier showed me why: most companies are building up process debt."
 tags: [ai-native, software-delivery, verification, process-debt, ooda]
 ---
 
@@ -86,7 +86,7 @@ Then I look at the companies I work with.
 
 "Continuous" is a word CI/CD has worn out. Almost everyone has a pipeline, and almost everyone now has AI that writes code. The [latest DX report](https://getdx.com/report/state-of-ai-impact-in-engineering-q3-report/), published in October 2026 and drawing on data from more than 500 companies, shows what happens next. Median weekly pull request throughput per developer rose **75.5%** in a year. Organisations with high AI code generation wait **105% longer** for a first review than those with low levels. DX's own summary: *"Review capacity hasn't kept pace with authoring capacity."*
 
-The [quarter before](https://getdx.com/report/state-of-ai-impact-in-engineering-q2-report/), DX put it even more plainly: *"AI is making individual tasks faster, but the surrounding system is absorbing the slack."* Deployment frequency went up, but mostly in small organisations with fewer than 100 engineers and in tech-sector teams. The share of time spent building new features instead of maintaining old ones stayed essentially flat.
+The [quarter before](https://getdx.com/report/state-of-ai-impact-in-engineering-q2-report/), DX put it even more plainly: *"AI is making individual tasks faster, but the surrounding system is absorbing the slack."* Deployment frequency went up across most segments, but the gains were concentrated in small organisations with fewer than 100 engineers and in tech-sector teams. The share of time spent building new features instead of maintaining old ones stayed essentially flat.
 
 So the agents got faster and the process didn't. The code waits for the same reviews, the same sign-offs, the same release windows. That isn't the top tech companies, of course. It's the many enterprises whose delivery process was designed for a different speed. Spawn, with fewer than ten people, is on the right side of that line. Most of the companies I work with aren't.
 
